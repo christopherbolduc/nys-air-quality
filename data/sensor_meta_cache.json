@@ -1,5 +1,5 @@
 {
-  "saved_at_utc": "2026-11-17T19:33:20.619672Z",
+  "saved_at_utc": "2026-12-04T19:35:15.980785Z",
   "sensor_meta": {
     "10454036": {
       "parameter_name": "temperature",
@@ -1306,6 +1306,26 @@
       "units": "c"
     },
     "17769572": {
+      "parameter_name": "um003",
+      "units": "particles/cm\u00b3"
+    },
+    "17770873": {
+      "parameter_name": "pm1",
+      "units": "\u00b5g/m\u00b3"
+    },
+    "17770874": {
+      "parameter_name": "pm25",
+      "units": "\u00b5g/m\u00b3"
+    },
+    "17770875": {
+      "parameter_name": "relativehumidity",
+      "units": "%"
+    },
+    "17770876": {
+      "parameter_name": "temperature",
+      "units": "c"
+    },
+    "17770877": {
       "parameter_name": "um003",
       "units": "particles/cm\u00b3"
     },
